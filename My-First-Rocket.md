@@ -1,5 +1,7 @@
 # So You Want To Go To Space
 
+## Part 1: Building The Rocket
+
 The first part of any space probe is the [Controller]. Crafting it is a bit pricey, but you only need one per rocket!
 
 ![](images/recipes/controller.png)
