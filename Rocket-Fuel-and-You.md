@@ -10,6 +10,8 @@ In the last part you built a lot of tanks, but unfortunately at the moment they 
 
 Kerosene is the heart of the spacecraft, the actual reactant that is burned to create thrust. Creating it is simple, feed some coal, charcoal, or logs into the [[Kerosene Extractor]].
 
+![](images/recipes/kerosene-extractor.png)
+
 ### Liquid Oxygen
 
 Liquid Oxygen is the oxidizer for the rocket, required for burning things without air! We're surrounded by the stuff (in gaseous form), but how do we get it out of that pesky atmosphere?
