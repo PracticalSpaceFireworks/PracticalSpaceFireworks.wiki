@@ -10,17 +10,17 @@ To help build the rocket body, you might want to craft some [Struts]. These are 
 
 ##### Cubic
 
-The most basic building block, cubic struts are the "glue" of any spacecraft.
+The most basic building block, cubic struts are the "glue" of any spacecraft.  
 ![](images/recipes/cubic-strut.png)
 
 ##### Sloped
 
-For that aerodynamic look.
+For that aerodynamic look.  
 ![](images/recipes/sloped-strut.png)
 
 #### Payload Complete
 
-By now you might have something that looks like this:
+By now you might have something that looks like this:  
 ![](images/first-rocket-stage1.png)
 
 This looks great, but it's not exactly going to space any time soon. To get something in to space, you need [tanks], [fuel] for those tanks, and [thrusters].
@@ -43,7 +43,7 @@ The most critical part of any rocket, thrusters are what will get you to space t
 
 #### Rocket Complete
 
-Now it's starting to look more like a real rocket!
+Now it's starting to look more like a real rocket!  
 ![](images/first-rocket-stage2.png)
 
 Congratulations again, you now have a completed rocket design. However, there's a bit more to be done before launch!
