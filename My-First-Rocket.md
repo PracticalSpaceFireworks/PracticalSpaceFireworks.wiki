@@ -8,7 +8,7 @@ The first part of any space probe is the [[Controller]]. Crafting it is a bit pr
 
 Then place it on the ground. Congratulations! You now have your first rocket. However, currently it doesn't really do much. Now comes the fun part, building the rocket!
 
-To help build the rocket body, you might want to craft some [Struts]. These are simple [[modules|Modules]] that don't do anything except connect other modules together, and look pretty. Currently there are two types of struts:
+To help build the rocket body, you might want to craft some [[struts|Strut]]. These are simple [[modules|Modules]] that don't do anything except connect other modules together, and look pretty. Currently there are two types of struts:
 
 #### Cubic
 
