@@ -58,6 +58,6 @@ The fuel valve can be placed into any tank on your spacecraft to convert it into
 
 ![](images/gui/fuel-valve.png)
 
-Once your rocket is full of both fuel components, you're ready for [[Launch|To Space]]!
+Once your rocket is full of both fuel components, you're ready for [[Launch|Getting to Space]]!
 
 ![](images/first-rocket-stage3.png)
